@@ -1,5 +1,3 @@
-https://capsule-render.vercel.app/api?type=checkered&color=gradient&text=Renan%20Barbosa&section=header&fontAlignY=50
-
 <h2 align="left">Renan Barbosa</h2>
 
 ###
